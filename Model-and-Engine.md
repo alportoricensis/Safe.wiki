@@ -3,6 +3,7 @@
 ![](https://github.com/alportoricensis/Safe/blob/main/AgencyStorymap%232.png)
 ![](https://github.com/alportoricensis/Safe/blob/main/DriverStorymap%231.png)
 ![](https://github.com/alportoricensis/Safe/blob/main/PassengerStorymap%231.png)
+![](https://github.com/alportoricensis/Safe/blob/main/PassengerStorymap%232.png)
 
 # Engine Architecture
 ![Engine Architecture for Safe!](https://github.com/alportoricensis/Safe/blob/main/EECS441_Engine_Architecture.png)
