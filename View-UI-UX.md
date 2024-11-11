@@ -41,10 +41,14 @@ Users can book ride requests in this view by inputting their pickup and drop-off
 
 [Account Page](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/Account/Views/AccountView.swift)
 
+Users can sign out and view their account information as well as navigate to the support chatbot.
+
 ### Passenger Chatbot Page
 <img src="https://github.com/user-attachments/assets/1d95db96-fa6b-4644-bbeb-5bc06c8816b6" height="500">
 
 [Chatbot](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/Account/Views/ChatbotView.swift)
+
+Users can ask the support chatbot queries about general navigation and questions about the app (booking rides, viewing information, etc)
 
 ##  Driver UI/UX 
 
