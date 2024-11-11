@@ -170,10 +170,11 @@ This route stores information regarding both pickup and drop-off locations. POST
     "isDropoff": bool
 }` DELETE requires the following to be present in the request:
 `{
-    "loc_name": string
+    "serviceName": string,
+    "locationName": string
 }`
 
-### /api/v1/settings/ranges/, methods = GET, POST
+### /api/v1/settings/ranges/, methods = GET, POST, DELETE
 This route stores information regarding both pickup and drop-off ranges. POST requires the following to be present in the request:
 `{
     "rangeLatitude": float,
@@ -183,17 +184,30 @@ This route stores information regarding both pickup and drop-off ranges. POST re
     "isDropoff": bool
 }` DELETE requires the following to be present in the request:
 `{
-    "loc_name": string
+    "serciceName": string
 }`
 
-### /api/v1/settings/services/, methods = GET, POST, DELETE
+### /api/v1/settings/services/, methods = GET, POST, DELETE, PATCH
 This route stores information regarding services and their time ranges. POST requires the following to be present in the request:
 `{
     "serviceName": string,
     "startTime": "%H:%M",
     "endTime": "%H:%M"
-
 }` DELETE requires the following to be present in the request:
 `{
     "serviceName": string
+}` PATCH requires the following to be present in the request:
+`{
+    "serviceName": string,
+    "startTime": "%H:%M",
+    "endTime": "%H:%M"
+}`
+
+## Chatbot Routes
+These routes are used by the passenger view to generate automated chatbot responses.
+
+### /api/v1/chat/, methods = POST
+This route communicates a passenger's message to the chatbot and returns an automated response. Requires the following to be present in the request:
+`{
+    "messages": list of strings
 }`
