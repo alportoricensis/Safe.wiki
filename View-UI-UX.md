@@ -23,7 +23,7 @@ Github Links:
 <img src="https://github.com/alportoricensis/Safe/blob/main/Wiki%20Images/Screenshot%202024-11-10%20at%209.26.25%E2%80%AFPM.png" alt="View Rides" height="500">
 </br>
 
-In the initial design, we had a button called directions which was supposed to initiate the pick-up process. This proved to be confusing for some users so to we changed the button to "pick-up" to better communicate the purpose of the button. The selected tab has bold text and a yellow underline to let the user know which tab they are on. 
+In the initial design, we had a button called directions which was supposed to initiate the pick-up process. This proved to be confusing for some users so to we changed the button to "Pickup" to better communicate the purpose of the button. The selected tab has bold text and a yellow underline to let the user know which tab they are on. 
 
 ## Dispatcher UI/UX
 
