@@ -1,9 +1,13 @@
 ## Passengers UI/UX
 
-## Passenger Sign In Page
+### Passenger Sign In Page
 <img src="https://github.com/user-attachments/assets/60aee172-b6f3-4849-ba00-f30e7d5df580" height="500">
 
 [Sign In Page](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/Authentication/Views/SignInView.swift)
+
+### Passenger Services Page
+<img src="https://github.com/user-attachments/assets/ce25e096-c90b-4f7e-937d-ef75082dac9b" height="500">
+[Services Page](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/RideServices/Views/RideServicesView.swift)
 
 
 ##  Driver UI/UX 
