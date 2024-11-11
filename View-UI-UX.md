@@ -7,8 +7,13 @@
 
 ### Passenger Services Page
 <img src="https://github.com/user-attachments/assets/ce25e096-c90b-4f7e-937d-ef75082dac9b" height="500">
+
 [Services Page](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/RideServices/Views/RideServicesView.swift)
 
+### Passenger Ride
+<img src="https://github.com/user-attachments/assets/06ee7bdd-5160-4b6a-8a45-caab7ee6a6b0" height="500">
+
+[Ride Request Page](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/RideRequest/Views/RideRequestView.swift)
 
 ##  Driver UI/UX 
 
