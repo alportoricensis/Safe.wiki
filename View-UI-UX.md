@@ -1,3 +1,10 @@
+## Passengers UI/UX
+
+## Passenger Sign In Page
+![simulator_screenshot_47F096A9-0457-4BF2-BA63-41754E70C5EF](https://github.com/user-attachments/assets/60aee172-b6f3-4849-ba00-f30e7d5df580)
+GitHub Link: [Sign In Page](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/Authentication/Views/SignInView.swift)
+
+
 ##  Driver UI/UX 
 
 ### Driver Sign-in Page
@@ -78,3 +85,4 @@ Github Link: [Times](https://github.com/alportoricensis/Safe/blob/main/dispatche
 Github Link: [Vehicles](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/src/Components/Pages/Vehicles.jsx)
 * Form for registering a vehicle
 * View existing registered vehicles
+
