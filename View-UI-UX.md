@@ -30,6 +30,12 @@ Users can book ride requests in this view by inputting their pickup and drop-off
 <img src="https://github.com/user-attachments/assets/b558c0eb-e514-470a-a993-4331d5f18285" height="500">
 
 [Bookings View](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/Bookings/Views/BookingsView.swift)
+
+### Passenger Ride Status Page
+<img width="181" alt="image" src="https://github.com/user-attachments/assets/9b112c18-f469-4edd-81c9-ebbe8c01329a">
+
+[Ride Status Page](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/Bookings/Views/RideStatusView.swift)
+
 ##  Driver UI/UX 
 
 
