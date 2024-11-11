@@ -56,7 +56,9 @@ Users can sign out and view their account information as well as navigate to the
 
 Users can ask the support chatbot queries about general navigation and questions about the app (booking rides, viewing information, etc)
 
-##  Driver UI/UX 
+##  Driver UI/UX
+### Driver UI/UX Flow 
+![](https://github.com/alportoricensis/Safe/blob/main/Wiki%20Images/Screenshot%202024-11-11%20at%201.32.43%E2%80%AFPM.png)
 
 ### Driver Sign-in Page
 
@@ -71,7 +73,7 @@ Seeing Assigned Rides
 Github Links:
 * [Main Page](https://github.com/alportoricensis/Safe/blob/main/driver_frontend/driver_frontend/ContentView.swift)
 * [View Current Rides](https://github.com/alportoricensis/Safe/blob/main/driver_frontend/driver_frontend/CurrRidesView.swift)
-* [RIde List](https://github.com/alportoricensis/Safe/blob/main/driver_frontend/driver_frontend/RideList.swift)
+* [Ride List](https://github.com/alportoricensis/Safe/blob/main/driver_frontend/driver_frontend/RideList.swift)
 
 * Two tabs showing current rides and completed rides
 * Logout button for the driver to log out their vehicle
