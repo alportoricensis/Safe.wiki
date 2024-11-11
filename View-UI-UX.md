@@ -4,7 +4,7 @@
 
 Github Links: [Sign in Page](https://github.com/alportoricensis/Safe/blob/main/driver_frontend/driver_frontend/LoginView.swift)  
 <br/>
-On this page, the user(driver) signs in using the username and password as well as with the VehicleID. This sends a request to the backend to authenticate the user, and mark the VehicleID as active. \
+On this page, the user(driver) signs in using the username and password as well as with the VehicleID. This sends a request to the backend to authenticate the user, and mark the VehicleID as active. Upon successful authentication the app begins the process of periodically sending the driver's current location to the backend to help track the driver.\
 <img src="https://github.com/alportoricensis/Safe/blob/main/Wiki%20Images/Screenshot%202024-11-10%20at%2011.21.38%E2%80%AFPM.png" alt="Alt text" height="500">
 <br/>
 
