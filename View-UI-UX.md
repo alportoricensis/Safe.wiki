@@ -14,6 +14,12 @@ Github Links:
 * [Main Page](https://github.com/alportoricensis/Safe/blob/main/driver_frontend/driver_frontend/ContentView.swift)
 * [View Current Rides](https://github.com/alportoricensis/Safe/blob/main/driver_frontend/driver_frontend/CurrRidesView.swift)
 * [RIde List](https://github.com/alportoricensis/Safe/blob/main/driver_frontend/driver_frontend/RideList.swift)
+
+* Two tabs showing current rides and completed rides
+* Logout button for the driver to log out their vehicle
+* Each ride has the pickup location, drop-off location, and passenger name
+*Pickup button that will give driver directions to passenger
+
 <img src="https://github.com/alportoricensis/Safe/blob/main/Wiki%20Images/Screenshot%202024-11-10%20at%209.26.25%E2%80%AFPM.png" alt="View Rides" height="500">
 
 
