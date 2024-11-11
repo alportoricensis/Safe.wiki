@@ -27,6 +27,9 @@ In the initial design, we had a button called directions which was supposed to i
 
 ## Dispatcher UI/UX
 
+### Dispatcher UI/UX Flow
+![](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/UI%3AUX%20Images/flow.png)
+
 ### Dispatcher Home Screen
 ![](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/UI%3AUX%20Images/home.png)
 Github Link: [Home](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/src/Components/Pages/Home.jsx)
