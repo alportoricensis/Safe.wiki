@@ -5,15 +5,21 @@
 
 [Sign In Page](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/Authentication/Views/SignInView.swift)
 
+Users can sign in through this view using Google OAuth, or continue as a guest. Signing in registers the UUID returned by Google with the backend, which is needed to book rides and retrieve past bookings.
+
 ### Passenger Services Page
 <img src="https://github.com/user-attachments/assets/ce25e096-c90b-4f7e-937d-ef75082dac9b" height="500">
 
 [Services Page](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/RideServices/Views/RideServicesView.swift)
 
+Users can view all available services set up by this agency, including their service times and cost. Tapping on a service widget brings up the ride request view for that particular service.
+
 ### Passenger Ride
 <img src="https://github.com/user-attachments/assets/06ee7bdd-5160-4b6a-8a45-caab7ee6a6b0" height="500">
 
 [Ride Request Page](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/RideRequest/Views/RideRequestView.swift)
+
+Users can book ride requests in this view by inputting their pickup and drop-off location, and confirming. Upon booking a ride, the app sends the request to the backend and users can view them in their bookings tab.
 
 ##  Driver UI/UX 
 
