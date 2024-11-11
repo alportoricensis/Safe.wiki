@@ -1,7 +1,7 @@
 ## Passengers UI/UX
 
 ## Passenger Sign In Page
-![simulator_screenshot_47F096A9-0457-4BF2-BA63-41754E70C5EF](https://github.com/user-attachments/assets/60aee172-b6f3-4849-ba00-f30e7d5df580)
+<img src="https://github.com/user-attachments/assets/60aee172-b6f3-4849-ba00-f30e7d5df580" height="500">
 GitHub Link: [Sign In Page](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/Authentication/Views/SignInView.swift)
 
 
