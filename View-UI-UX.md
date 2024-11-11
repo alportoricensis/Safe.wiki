@@ -17,4 +17,53 @@ Github Links:
 <img src="https://github.com/alportoricensis/Safe/blob/main/Wiki%20Images/Screenshot%202024-11-10%20at%209.26.25%E2%80%AFPM.png" alt="View Rides" height="500">
 
 
+## Dispatcher UI/UX
 
+### Dispatcher Home Screen
+![](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/UI%3AUX%20Images/home.png)
+Github Link: [Home](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/src/Components/Pages/Home.jsx)
+* Logged in Username
+* List of Services (with links to dispatch view)
+
+### Dispatcher Dispatch Screen
+![](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/UI%3AUX%20Images/dispatch.png)
+Github Link: [Dispatch](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/src/Components/Pages/Dispatch.jsx)
+* Form for creating a booking
+* View active rides (option to cancel)
+* View active vehicles
+* View map with active vehicles (centered on service center)
+
+### Dispatcher Settings Screen
+![](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/UI%3AUX%20Images/settings.png)
+Github Link: [Settings](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/src/Components/Pages/Settings.jsx)
+* Settings options (with links)
+
+### Dispatcher Services Screen
+![](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/UI%3AUX%20Images/services.png)
+Github Link: [Services](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/src/Components/Pages/Services.jsx)
+* Form for adding a service
+* View existing services
+
+### Dispatcher Service Ranges Screen
+![](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/UI%3AUX%20Images/ranges.png)
+Github Link: [Ranges](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/src/Components/Pages/Ranges.jsx)
+* Form for adding a service range
+* View existing service ranges
+
+### Dispatcher Service Locations Screen
+![](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/UI%3AUX%20Images/locations.png)
+Github Link: [Locations](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/src/Components/Pages/Locations.jsx)
+* Form for adding a service location
+* View existing service locations
+
+### Dispatcher Service Times Screen
+![](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/UI%3AUX%20Images/times.png)
+Github Link: [Times](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/src/Components/Pages/Times.jsx)
+* Form for adding a service time
+* View existing service times
+
+### Dispatcher Register Vehicles Screen
+![](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/UI%3AUX%20Images/vehicles.png)
+Github Link: [Vehicles](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/src/Components/Pages/Vehicles.jsx)
+* Form for registering a vehicle
+* View existing registered vehicles
