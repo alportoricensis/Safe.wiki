@@ -26,15 +26,21 @@ Users can book ride requests in this view by inputting their pickup and drop-off
 
 [Waiting Page](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/RideRequest/Views/WaitingView.swift)
 
+This page is awaits confirmation that the ride was booked properly, and loads the assigned driver afterwards.
+
 ### Passenger Bookings Page
 <img src="https://github.com/user-attachments/assets/b558c0eb-e514-470a-a993-4331d5f18285" height="500">
 
 [Bookings View](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/Bookings/Views/BookingsView.swift)
 
+Users can view all their previously booked rides on this page, including information about their pickup and drop-off times, and status. Users can also track their drivers by selecting a ride request.
+
 ### Passenger Ride Status Page
 <img width="181" alt="image" src="https://github.com/user-attachments/assets/9b112c18-f469-4edd-81c9-ebbe8c01329a">
 
 [Ride Status Page](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/Bookings/Views/RideStatusView.swift)
+
+This page has the ride status for a single ride, including live driver tracking, estimated pickup time, and estimated drop-off time.
 
 ##  Driver UI/UX 
 
