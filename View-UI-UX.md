@@ -59,7 +59,7 @@ Github Link: [Locations](https://github.com/alportoricensis/Safe/blob/main/dispa
 ### Dispatcher Service Times Screen
 ![](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/UI%3AUX%20Images/times.png)
 Github Link: [Times](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/src/Components/Pages/Times.jsx)
-* Form for adding a service time
+* Form for updating a service time
 * View existing service times
 
 ### Dispatcher Register Vehicles Screen
