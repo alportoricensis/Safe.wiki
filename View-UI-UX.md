@@ -2,7 +2,8 @@
 
 ## Passenger Sign In Page
 <img src="https://github.com/user-attachments/assets/60aee172-b6f3-4849-ba00-f30e7d5df580" height="500">
-GitHub Link: [Sign In Page](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/Authentication/Views/SignInView.swift)
+
+[Sign In Page](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/Authentication/Views/SignInView.swift)
 
 
 ##  Driver UI/UX 
