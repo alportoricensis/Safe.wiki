@@ -4,5 +4,4 @@
 * Aryan Pal
 * James Nesbitt
 * Bhavesh Vuyyuru
-* Joseph Wood
 * Kunal Mansukhani
