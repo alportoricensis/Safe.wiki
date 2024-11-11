@@ -26,15 +26,21 @@ Users can book ride requests in this view by inputting their pickup and drop-off
 
 [Waiting Page](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/RideRequest/Views/WaitingView.swift)
 
+This view acts as a confirmation after a passenger books a ride, and updates when the ride has been assigned to a vehicle.
+
 ### Passenger Bookings Page
 <img src="https://github.com/user-attachments/assets/b558c0eb-e514-470a-a993-4331d5f18285" height="500">
 
 [Bookings View](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/Bookings/Views/BookingsView.swift)
 
+Users can view previous bookings in this page, including estimated pickup, drop-off time, locations, and status.
+
 ### Passenger Ride Status Page
 <img width="181" alt="image" src="https://github.com/user-attachments/assets/9b112c18-f469-4edd-81c9-ebbe8c01329a">
 
 [Ride Status Page](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/Bookings/Views/RideStatusView.swift)
+
+Users can view the status for a ride on this page, including estimated pickup and drop-off time, and track their vehicle in real time.
 
 ### Passenger Account page
 <img src="https://github.com/user-attachments/assets/a1951db6-fa58-41c8-81e0-64a921dc23fe" height="500">
@@ -49,10 +55,6 @@ Users can sign out and view their account information as well as navigate to the
 [Chatbot](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/Account/Views/ChatbotView.swift)
 
 Users can ask the support chatbot queries about general navigation and questions about the app (booking rides, viewing information, etc)
-
-##  Driver UI/UX 
-
-
 
 ##  Driver UI/UX 
 
