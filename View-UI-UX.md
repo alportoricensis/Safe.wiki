@@ -21,6 +21,18 @@ Users can view all available services set up by this agency, including their ser
 
 Users can book ride requests in this view by inputting their pickup and drop-off location, and confirming. Upon booking a ride, the app sends the request to the backend and users can view them in their bookings tab.
 
+### Passenger Waiting page
+<img src="https://github.com/user-attachments/assets/db7bd798-5d2f-4a4a-ab14-06970b26773f" height="500">
+
+[Waiting Page](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/RideRequest/Views/WaitingView.swift)
+
+### Passenger Bookings Page
+<img src="https://github.com/user-attachments/assets/b558c0eb-e514-470a-a993-4331d5f18285" height="500">
+
+[Bookings View](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/Bookings/Views/BookingsView.swift)
+##  Driver UI/UX 
+
+
 ##  Driver UI/UX 
 
 ### Driver Sign-in Page
