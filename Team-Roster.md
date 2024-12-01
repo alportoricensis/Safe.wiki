@@ -2,12 +2,12 @@
 ## Alex Nunez-Carrasquillo
 Developed the backend REST API for Safe! using Flask & Python.
 ## Teage Johnson
-<TODO>
+TODO
 ## Aryan Pal
-<TODO>
+TODO
 ## James Nesbitt
-<TODO>
+TODO
 ## Bhavesh Vuyyuru
-<TODO>
+TODO
 ## Kunal Mansukhani
-<TODO>
+TODO
