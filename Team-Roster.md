@@ -1,6 +1,6 @@
 # Team Roster for Safe!
 ## Alex Nunez-Carrasquillo
-Developed the backend REST API for Safe! using Flask & Python.
+Planned the architecture for Safe!, including functionalities for the backend and different frontends. Primarily developed the backend API utilizing Flask, which integrated all three frontends by coordinating passenger assignments using Google's Route Optimization API. Designed the database used by Safe! to allow agencies to set up new services and vehicles using Postgres. 
 ## Teage Johnson
 TODO
 ## Aryan Pal
