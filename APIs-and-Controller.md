@@ -219,3 +219,4 @@ This route communicates a passenger's message to the chatbot and returns an auto
 ## Google Gemini API
 ## Google Places API
 ## Google Maps API
+## Google Directions API
