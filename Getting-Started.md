@@ -10,7 +10,9 @@ passenger/driver applications written in Swift for iOS.
 The following instructions borrow heavily from the [Flask tutorial from EECS 485](https://eecs485staff.github.io/p2-insta485-serverside/setup_flask.html). 
 First, clone the github repository containing the backend application using: \
 ```git clone https://github.com/alportoricensis/Safe.git``` \
-This will clone the github repository into your current folder. Because Safe!'s backend is written using Flask,
+This will clone the github repository into your current folder. Safe's backend code is under ```/Safe/Safe_backend```. \
+Run ```cd /Safe/Safe_backend``` to navigate to the proper directory.
+Because Safe!'s backend is written using Flask,
 you will need to setup a Python virtual environment to be able to run it. Assuming python3 is installed
 locally, run the following command to create a virtual environment: \
 ```python3 -m venv env/``` \
@@ -24,9 +26,7 @@ downloaded with the backend. To do this, run: \
 Everything needed to run the backend has now been installed! To run the backend, run: \
 ```flask --app safe_backend --debug run --host 0.0.0.0 --port 8000``` \
 You should see a message saying ```* Serving Flask app 'safe_backend'```, confirming the backend is
-running. Note that this is **not a production server**, but rather a development server. To run Safe!
-in a proper production server for your agency, you can follow the instructions for [deploying a Flask app
-on AWS](https://eecs485staff.github.io/p2-insta485-serverside/setup_aws.html) from EECS 485. \
+running. Note that this is **not a production server**, but rather a development server.
 
 #### Installing Postgres
 Safe! uses a database to store locations, vehicles, users, and ride requests. The following section provides
@@ -47,6 +47,7 @@ Oracle, or Azure provide.
   To install Postgres on a Linux environment, run the following command: <br>
   ```sudo apt install postgresql``` <br>
 </details>
+
 After you've installed and run Postgres, Safe! requires you do two things: 1) configure a user for the
 database, and 2) create a database which Safe! will populate with tables when it first runs. To do so: <br>
   ```sudo -u postgres psql``` <br>
@@ -69,6 +70,10 @@ this will prompt you to login to Google. Use the same account that was used to c
 After successfully logging in, your credentials will be stored locally. Lastly, in Line 129 of ```safe_backend/api/vehicles.py```,
 change the request.parent string to match the name you gave to your project before. For example: \
 ```request.parent = "projects/<your_project_name>"``` \
+To run Safe! in a proper production server for your agency, you can follow the instructions for [deploying a Flask app
+on AWS](https://eecs485staff.github.io/p2-insta485-serverside/setup_aws.html) from EECS 485. \
+While developing Safe, we used an Amazon Web Services Lightsail instance. For instructions on setting up \
+a production Flask app with Lightsail, you can follow [these instructions](https://aws.amazon.com/tutorials/serve-a-flask-app/).
 That should be everything needed to run the backend!
 
 ### Accessing the Agency Web Application
@@ -76,7 +81,7 @@ Most of what is needed to run the agency web application was bundled with the ba
 provides routes, views, and templates needed to run it, save for the JS webpack needed to run the dispatcher view.
 This section assumes you've followed the instructions for setting up the backend. In the same directory the 
 backend lives, run: \
-```npx webpack``` \
+```npx start``` \
 This will create the JavaScript bundle needed in the dispatcher view. The agency web application provides
 functionality for creating services, registering vehicles, specifying service ranges, and servicing rides.
 You should be able to navigate the dispatcher view through the same IP address the Flask server is running
