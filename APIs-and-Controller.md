@@ -1,4 +1,4 @@
-# API Routes
+# Backend API Routes
 
 
 ## Application Routes
@@ -211,3 +211,11 @@ This route communicates a passenger's message to the chatbot and returns an auto
 `{
     "messages": list of strings
 }`
+
+# 3rd-Party APIs
+## Google Route Optimization API
+[Google's Route Optimization API](https://developers.google.com/maps/documentation/route-optimization/overview) is used in the backend to determine optimal passenger-vehicle assignments. The backend communicates with the Route Optimization API through the [client functions provided by Google](https://github.com/googleapis/google-cloud-python/tree/main/packages/google-maps-routeoptimization), which requires the user to set up a project and billing as described in Getting Started. The code that sets up the client for Route Optimization requests is linked [here](https://github.com/alportoricensis/Safe/blob/a6e2ebb87821090ceae3c00f510dde4df32e26e9/Safe_backend/safe_backend/api/utils.py#L86-L106). The code that handles Route Optimization models is linked [here](https://github.com/alportoricensis/Safe/blob/a6e2ebb87821090ceae3c00f510dde4df32e26e9/Safe_backend/safe_backend/api/utils.py#L112-L173). The backend passes in a ShipmentModel, which consists of: vehicles, including current coordinates, vehicle label, capacity limit and range; shipments (analogous to a single ride booking), including coordinates, number of passengers, pickup coordinates, drop-off coordinates, ride label, and time it takes to load and unload passengers. The code that handles parsing responses from Route Optimization is linked [here](https://github.com/alportoricensis/Safe/blob/a6e2ebb87821090ceae3c00f510dde4df32e26e9/Safe_backend/safe_backend/api/vehicles.py#L28-L43). This assigns rides to a vehicle by matching vehicle labels and shipment labels as returned by the Route Optimization API, while also updating estimated pickup and drop-off times.
+
+## Google Gemini API
+## Google Places API
+## Google Maps API
