@@ -203,6 +203,24 @@ This route stores information regarding services and their time ranges. POST req
     "endTime": "%H:%M"
 }`
 
+### /api/v1/settings/faq/, methods = GET, POST, DELETE
+This route stores information regarding frequently-asked questions for different services provided by this agency. POST requires the following to be present in the request:
+`{
+    "serviceName": string,
+    "question": string,
+    "answer": string
+}` 
+On success, returns {"msg": "Succesfully added Q&A"}, 200
+DELETE requires the following to be present in the request:
+`{
+    "qid": integer
+}` 
+On success, returns {"msg": "Succesfully deleted Q&A with <qid>"}, 200
+GET does not require anything to be present in the request, and returns:
+`{
+    "serviceName": {array of "qid": integer, "question": string, "answer": string}
+}`
+
 ## Chatbot Routes
 These routes are used by the passenger view to generate automated chatbot responses.
 
