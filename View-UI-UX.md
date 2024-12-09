@@ -98,6 +98,11 @@ In the initial design, we had a button called directions which was supposed to i
 ### Driver Stats
 <img src ="https://github.com/alportoricensis/Safe/blob/main/Wiki%20Images/Simulator%20Screenshot%20-%20iPhone%2016%20-%202024-12-09%20at%2016.28.16.png" alt="Driver stats" height="500">
 
+Github Links:
+* [Ride Stats View](https://github.com/alportoricensis/Safe/blob/main/driver_frontend/driver_frontend/Ride%20History/RideHistoryView.swift)
+* [Todays stats](https://github.com/alportoricensis/Safe/blob/main/driver_frontend/driver_frontend/Ride%20History/TodaysRides.swift)
+* [Previous Shifts](https://github.com/alportoricensis/Safe/blob/main/driver_frontend/driver_frontend/Ride%20History/PreviousStats.swift)
+
 ## Dispatcher UI/UX
 
 ### Dispatcher UI/UX Flow
