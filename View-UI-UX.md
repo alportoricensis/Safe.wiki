@@ -116,7 +116,7 @@ Github Link: [Dispatch](https://github.com/alportoricensis/Safe/blob/main/dispat
 
 ### Dispatcher FAQ Screen
 ![](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/UI%3AUX%20Images/faq.png)
-Github Link: [Settings](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/src/Components/Pages/FAQ.jsx)
+Github Link: [FAQ](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/src/Components/Pages/FAQ.jsx)
 * Form for adding a frequently asked question (and answer)
 * View existing frequently asked questions (and answers)
 
