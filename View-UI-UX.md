@@ -96,6 +96,7 @@ Github Links:
 In the initial design, we had a button called directions which was supposed to initiate the pick-up process. This proved to be confusing for some users so to we changed the button to "Pickup" to better communicate the purpose of the button. The selected tab has bold text and a yellow underline to let the user know which tab they are on. 
 </br>
 ### Driver Stats
+<img src ="https://github.com/alportoricensis/Safe/blob/main/Wiki%20Images/Simulator%20Screenshot%20-%20iPhone%2016%20-%202024-12-09%20at%2016.28.16.png" alt="Driver stats" height="500">
 
 ## Dispatcher UI/UX
 
