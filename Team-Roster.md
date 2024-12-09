@@ -10,4 +10,4 @@ Worked on the Driver Frontend, working on views such as Login, Menu, and Configu
 ## Bhavesh Vuyyuru
 TODO
 ## Kunal Mansukhani
-TODO
+I built the passenger frontend, doing authentication, services, ride requests, bookings, account management, and chatbot functionality. I also implemented the chatbot on the backend, enabling general Q&A for the user, ability to book and cancel rides and view current/past bookings. Additionally, during the UI/UX design phase, I designed the basic components for the app shared across the passenger and driver frontends.    
