@@ -7,6 +7,7 @@
 
 # Engine Architecture
 ![Engine Architecture for Safe!](https://github.com/alportoricensis/Safe/blob/main/EECS441_Engine_Architecture.png)
+We opted for this engine architecture to divide the project into stand-alone parts that could be developed and tested semi-independently. Because the backend coordinates assignments, all of the logic for vehicle tracking and bookings rides can stay in a single place, rather than have different sources of truth in each frontend. Furthermore, we opted to include the dispatcher view to provide agencies with an easy-to-use method of setting up services, which would be out of place on a mobile application. This architecture would also allow agencies to customize the app to their needs; for example, with the booking ride feature on the agency web app, an agency could technically opt to not use the passenger and driver mobile apps to coordinate their services.
 
 ## Agency Web Application
 The agency web application is the main view micro-transit agencies use to set up a service, monitor assignments, and retrieve service usage statistics. The application has the following routes:
