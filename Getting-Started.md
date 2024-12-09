@@ -79,6 +79,8 @@ That should be everything needed to run the backend!
 ### Running the Dispatcher Frontend
 To run the agency web application simply navigate to the "dispatcher_frontend" folder and run the following command: "npm run start". This will host the dispatcher frontend on a localhost server and provide a connection to the backend server.
 
+If the maps fail to load, you will need to add a ".env" file to the "dispatcher_frontend" folder that contains the following: "REACT_APP_GOOGLE_MAPS_API_KEY=<key>". This key can be obtained by creating a new google cloud project and enabling the Places API and the Maps API. The Places API will allow for geocoding of addresses while the Maps API will provide embedded maps.
+
 ### Running the Driver Frontend
 
 ### Running the Passenger App
