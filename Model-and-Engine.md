@@ -10,10 +10,14 @@
 
 ## Agency Web Application
 The agency web application is the main view micro-transit agencies use to set up a service, monitor assignments, and retrieve service usage statistics. The application has the following routes:
-* /service/dispatch/ - Main view for dispatching written using JavaScript with the React framework. This is a client-side dynamic webpage that displays active rides, itineraries, and vehicle locations, through API calls to the backend.
-* /service/settings/ - Settings page for agency service constraints (such as registering vehicles and service range). This is a static webpage that provides an interface to the API.
-* /login/ - Login page for providers
-The agency web application is primarily written using HTML/CSS and JavaScript.
+* /dispatch/ - Displays active rides, itineraries, and vehicle locations
+* /faq/ - View/update frequently asked questions
+* /settings/services/ - View/update services
+* /settings/ranges/ - View/update service ranges
+* /settings/locations/ - View/update service pick-up locations
+* /settings/times/ - View/update service times
+* /settings/vehicles/ - View/update registered vehicles
+All pages were written using JSX with react.
 
 ## Passenger Mobile App
 The passenger mobile app is an iOS app written with Swift, and provides an interface for passengers to book rides with micro-transit agencies. The passenger app interfaces with the backend, making HTTP calls to book rides, cancel rides, retrieve services available, and retrieve prior bookings from the passenger.
