@@ -76,16 +76,8 @@ While developing Safe, we used an Amazon Web Services Lightsail instance. For in
 a production Flask app with Lightsail, you can follow [these instructions](https://aws.amazon.com/tutorials/serve-a-flask-app/).
 That should be everything needed to run the backend!
 
-### Accessing the Agency Web Application
-Most of what is needed to run the agency web application was bundled with the backend api. The backend api
-provides routes, views, and templates needed to run it, save for the JS webpack needed to run the dispatcher view.
-This section assumes you've followed the instructions for setting up the backend. In the same directory the 
-backend lives, run: \
-```npx start``` \
-This will create the JavaScript bundle needed in the dispatcher view. The agency web application provides
-functionality for creating services, registering vehicles, specifying service ranges, and servicing rides.
-You should be able to navigate the dispatcher view through the same IP address the Flask server is running
-on.
+### Running the Dispatcher Frontend
+To run the agency web application simply navigate to the "dispatcher_frontend" folder and run the following command: "npm run start". This will host the dispatcher frontend on a localhost server and provide a connection to the backend server.
 
 ### Running the Driver Frontend
 
