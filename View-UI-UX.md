@@ -58,7 +58,7 @@ Users can ask the support chatbot queries about general navigation and questions
 
 ##  Driver UI/UX
 ### Driver UI/UX Flow 
-![](https://github.com/alportoricensis/Safe/blob/main/Wiki%20Images/Screenshot%202024-11-11%20at%201.32.43%E2%80%AFPM.png)
+![](https://github.com/alportoricensis/Safe/blob/main/Wiki%20Images/Screenshot%202024-12-09%20at%2012.00.23%E2%80%AFAM.png)
 
 ### Driver Sign-in Page
 
@@ -68,10 +68,20 @@ On this page, the user(driver) signs in using the username and password as well 
 <img src="https://github.com/alportoricensis/Safe/blob/main/Wiki%20Images/Screenshot%202024-11-10%20at%2011.21.38%E2%80%AFPM.png" alt="Alt text" height="500">
 <br/>
 
-### Driver Main Page 
+### Driver Menu View
+Navigate to Assigned Rides or Ride Statistics
+Github Links:
+* [Menu View](https://github.com/alportoricensis/Safe/blob/main/driver_frontend/driver_frontend/MenuView.swift)
+Currently, only the two buttons are implemented, Ride Statistics and Assigned Rides, but other options are clickable and there are templates if one wants to build on top of them.
+Before we had the landing page be the assigned rides view, but we wanted to isolate ride statistics and that page, leading us to implement a menu view
+<img src="https://github.com/alportoricensis/Safe/blob/main/Wiki%20Images/Simulator%20Screenshot%20-%20iPhone%2016%20Pro%20-%202024-12-09%20at%2000.02.02.png" alt="Alt text" height="500">
+<br/>
+
+
+### Driver Assigned Rides Page 
 Seeing Assigned Rides
 Github Links:
-* [Main Page](https://github.com/alportoricensis/Safe/blob/main/driver_frontend/driver_frontend/ContentView.swift)
+* [Assigned Rides](https://github.com/alportoricensis/Safe/blob/main/driver_frontend/driver_frontend/ContentView.swift)
 * [View Current Rides](https://github.com/alportoricensis/Safe/blob/main/driver_frontend/driver_frontend/CurrRidesView.swift)
 * [Ride List](https://github.com/alportoricensis/Safe/blob/main/driver_frontend/driver_frontend/RideList.swift)
 
