@@ -103,6 +103,8 @@ Github Links:
 * [Todays stats](https://github.com/alportoricensis/Safe/blob/main/driver_frontend/driver_frontend/Ride%20History/TodaysRides.swift)
 * [Previous Shifts](https://github.com/alportoricensis/Safe/blob/main/driver_frontend/driver_frontend/Ride%20History/PreviousStats.swift)
 
+Displays the shift stats for a driver. Can toggle between the current days shifts or the previous week stats. Driver can see the date, miles driven, and passengers taken for each day.
+
 ## Dispatcher UI/UX
 
 ### Dispatcher UI/UX Flow
