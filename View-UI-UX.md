@@ -114,6 +114,12 @@ Github Link: [Dispatch](https://github.com/alportoricensis/Safe/blob/main/dispat
 * View active vehicles
 * View map with active vehicles (centered on service center)
 
+### Dispatcher FAQ Screen
+![](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/UI%3AUX%20Images/faq.png)
+Github Link: [Settings](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/src/Components/Pages/FAQ.jsx)
+* Form for adding a frequently asked question (and answer)
+* View existing frequently asked questions (and answers)
+
 ### Dispatcher Settings Screen
 ![](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/UI%3AUX%20Images/settings.png)
 Github Link: [Settings](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/src/Components/Pages/Settings.jsx)
