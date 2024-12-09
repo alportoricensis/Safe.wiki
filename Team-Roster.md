@@ -2,7 +2,7 @@
 ## Alex Nunez-Carrasquillo
 Planned the architecture for Safe!, including functionalities for the backend and different frontends. Primarily developed the backend API utilizing Flask, which integrated all three frontends by coordinating passenger to vehicle assignments using Google's Route Optimization API. Designed the database used by Safe! to allow agencies to set up new services and vehicles using Postgres. 
 ## Teage Johnson
-TODO
+Worked on building a web application for the Dispatcher Frontend. Application allowed service providers to view and update information regarding rides, vehicles, and provider settings. All pages were created using JSX with React with API connections to Google Maps allowing for address geocoding and interactive maps. Additionally, an API connection to the backend was made for up-to-date information regarding rides, vehicles, and provider settings amongst all three frontends.
 ## Aryan Pal
 TODO
 ## James Nesbitt
