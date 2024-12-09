@@ -17,6 +17,7 @@ The agency web application is the main view micro-transit agencies use to set up
 * /settings/locations/ - View/update service pick-up locations
 * /settings/times/ - View/update service times
 * /settings/vehicles/ - View/update registered vehicles
+<br/>
 All pages were written using JSX with react.
 
 ## Passenger Mobile App
