@@ -90,7 +90,7 @@ Github Links:
 * Each ride has the pickup location, drop-off location, and passenger name
 *Pickup button that will give driver directions to passenger
 
-<img src="https://github.com/alportoricensis/Safe/blob/main/Wiki%20Images/Screenshot%202024-11-10%20at%209.26.25%E2%80%AFPM.png" alt="View Rides" height="500">
+<img src="https://github.com/alportoricensis/Safe/blob/main/Wiki%20Images/Simulator%20Screenshot%20-%20iPhone%2016%20Pro%20-%202024-12-09%20at%2000.02.24.png" alt="View Rides" height="500">
 </br>
 
 In the initial design, we had a button called directions which was supposed to initiate the pick-up process. This proved to be confusing for some users so to we changed the button to "Pickup" to better communicate the purpose of the button. The selected tab has bold text and a yellow underline to let the user know which tab they are on. 
