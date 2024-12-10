@@ -8,6 +8,7 @@ TODO
 ## James Nesbitt
 Worked on the Driver Frontend, working on views such as Login, Menu, and Configuring the Ride Card/ Directions view. All were developed in Swift and utilized HTTP requests to the backend and the Google Maps API and the Google Directions API to provide directions to the Driver. Also helped implement Function Calling via Gemini, to allow the user to book and cancel a ride using the chatbot. This was handled in the backend in Python and using the Gemini API.
 ## Bhavesh Vuyyuru
-TODO
+I worked on the driver frontend. Contributed to views for assigned driver rides and driver stats for current and previous shifts. These were developed using Swift and making http requests to the backend to get relevant information.
+
 ## Kunal Mansukhani
 I built the passenger frontend, doing authentication, services, ride requests, bookings, account management, and chatbot functionality. I also implemented the chatbot on the backend, enabling general Q&A for the user, ability to book and cancel rides and view current/past bookings. Additionally, during the UI/UX design phase, I designed the basic components for the app shared across the passenger and driver frontends.    
