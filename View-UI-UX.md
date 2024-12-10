@@ -117,7 +117,7 @@ Github Links:
 * [Googles Map](https://github.com/alportoricensis/Safe/blob/main/driver_frontend/driver_frontend/Assigned%20Rides/MapView.swift)
 * [Picking/Dropoff](https://github.com/alportoricensis/Safe/blob/main/driver_frontend/driver_frontend/Assigned%20Rides/RideView.swift)
 
-Driver gets directions to go to the passenger using google maps navigation
+Driver gets directions to go to the passenger using google maps navigation. The text of the button effectively explains what the button does improving the user's experience. The highlighted blue line provide the route the driver should take to get to the passenger. This is an easy to understand UI
 
 ## Dispatcher UI/UX
 
