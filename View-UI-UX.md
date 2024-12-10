@@ -10,6 +10,8 @@
 
 Users can sign in through this view using Google OAuth, or continue as a guest. Signing in registers the UUID returned by Google with the backend, which is needed to book rides and retrieve past bookings.
 
+The goal was to make this a simple screen for the user to know exactly what to do next--sign in. Also, we wanted to add our slogan, "Get there safely, every ride, every time" to emphasize the value proposition of our app--safety, reliability, and consistency. 
+
 ### Passenger Services Page
 <img src="https://github.com/user-attachments/assets/ce25e096-c90b-4f7e-937d-ef75082dac9b" height="500">
 
