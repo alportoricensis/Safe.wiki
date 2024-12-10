@@ -1,4 +1,7 @@
 ## Passengers UI/UX
+### Passenger UI/UX Flow
+<img src="https://github.com/user-attachments/assets/602d36e7-0652-4adb-bfd2-36ae098a5aed" height="1000")
+
 
 ### Passenger Sign In Page
 <img src="https://github.com/user-attachments/assets/60aee172-b6f3-4849-ba00-f30e7d5df580" height="500">
