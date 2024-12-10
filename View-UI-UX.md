@@ -129,6 +129,8 @@ Driver gets directions to go to the passenger using google maps navigation
 Github Link: [Home](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/src/Components/Pages/Home.jsx)
 * Logged in Username
 * List of Services (with links to dispatch view)
+<br />
+Users had trouble understanding the icons and which page they navigated to so we added text underneath each icon so that users understand which service they lead to.
 
 ### Dispatcher Dispatch Screen
 ![](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/UI%20Images/dispatch.png)
@@ -143,6 +145,8 @@ Github Link: [Dispatch](https://github.com/alportoricensis/Safe/blob/main/dispat
 Github Link: [FAQ](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/src/Components/Pages/FAQ.jsx)
 * Form for adding a frequently asked question (and answer)
 * View existing frequently asked questions (and answers)
+<br />
+We added an FAQ page in order to allow the service provider to change and view frequently asked questions as opposed to hard-coding them into the backend.
 
 ### Dispatcher Settings Screen
 ![](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/UI%20Images/settings.png)
@@ -178,4 +182,5 @@ Github Link: [Times](https://github.com/alportoricensis/Safe/blob/main/dispatche
 Github Link: [Vehicles](https://github.com/alportoricensis/Safe/blob/main/dispatcher_frontend/src/Components/Pages/Vehicles.jsx)
 * Form for registering a vehicle
 * View existing registered vehicles
-
+<br/>
+Users had trouble registering a vehicle as the button indicated that it would add a driver. We changed the button text and the form title to let users know that it controls adding the vehicle.
