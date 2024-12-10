@@ -28,7 +28,7 @@ We made this screen the first screen so that users know they have to pick a serv
 
 Users can book ride requests in this view by inputting their pickup and drop-off location, and confirming. Upon booking a ride, the app sends the request to the backend and users can view them in their bookings tab.
 
-Since there's a discrete set of possible pickup points, it's a better UX to make it a dropdown rather than selecting on the map. 
+Since there's a discrete set of possible pickup points, it's a better UX to make it a dropdown rather than selecting on the map. This should reduce the average ride booking time from 34 seconds, as observed in our usability tests, to a faster and more efficient experience.
 
 ### Passenger Bookings Page
 <img src="https://github.com/user-attachments/assets/b558c0eb-e514-470a-a993-4331d5f18285" height="500">
@@ -36,6 +36,8 @@ Since there's a discrete set of possible pickup points, it's a better UX to make
 [Bookings View](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/Bookings/Views/BookingsView.swift)
 
 Users can view previous bookings in this page, including estimated pickup, drop-off time, locations, and status.
+
+We also made it so the bottom bar is labeled instead of only the icon since we found that during our usability tests, 43% of users could not locate the bookings tab due to the icon being unclear. 
 
 ### Passenger Ride Status Page
 <img width="181" alt="image" src="https://github.com/user-attachments/assets/9b112c18-f469-4edd-81c9-ebbe8c01329a">
