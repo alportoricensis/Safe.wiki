@@ -19,12 +19,16 @@ The goal was to make this a simple screen for the user to know exactly what to d
 
 Users can view all available services set up by this agency, including their service times and cost. Tapping on a service widget brings up the ride request view for that particular service.
 
+We made this screen the first screen so that users know they have to pick a service in order to book a ride. It streamlines the process of requesting a ride. We also standardized the format of each service card so it enhances readability. 
+
 ### Passenger Ride
 <img src="https://github.com/user-attachments/assets/06ee7bdd-5160-4b6a-8a45-caab7ee6a6b0" height="500">
 
 [Ride Request Page](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/RideRequest/Views/RideRequestView.swift)
 
 Users can book ride requests in this view by inputting their pickup and drop-off location, and confirming. Upon booking a ride, the app sends the request to the backend and users can view them in their bookings tab.
+
+Since there's a discrete set of possible pickup points, it's a better UX to make it a dropdown rather than selecting on the map. 
 
 ### Passenger Bookings Page
 <img src="https://github.com/user-attachments/assets/b558c0eb-e514-470a-a993-4331d5f18285" height="500">
