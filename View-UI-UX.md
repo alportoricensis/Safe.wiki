@@ -100,7 +100,7 @@ Displays the shift stats for a driver. Can toggle between the current days shift
 </br>
 
 ### Drive Navigation
-<img src="https://github.com/alportoricensis/Safe/blob/main/Wiki%20Images/Simulator%20Screenshot%20-%20iPhone%2016%20Pro%20-%202024-12-09%20at%2000.02.39.png" alt="Driver Navigation" height="500>
+<img src ="https://github.com/alportoricensis/Safe/blob/main/Wiki%20Images/Simulator%20Screenshot%20-%20iPhone%2016%20Pro%20-%202024-12-09%20at%2000.02.39.png" height="500">
 
 Github Links:
 * [Googles Map](https://github.com/alportoricensis/Safe/blob/main/driver_frontend/driver_frontend/Assigned%20Rides/MapView.swift)
