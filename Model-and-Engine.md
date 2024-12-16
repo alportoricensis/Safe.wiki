@@ -51,6 +51,8 @@ class AuthViewModel: ObservableObject {
     @Published var isAuthenticated = false
     @Published var error: Error?
 ```
+Location services are managed by the [LocationManager](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Core/Navigation/LocationManager.swift) class, which wraps CoreLocation functionality to track user position and handle location permissions. This is used throughout the app for ride requests and location-based features.
+The models and engines work together to create a cohesive system. For example, when a user requests a ride, the RideRequestViewModel creates a booking using the Service model's details, the user's location from LocationManager, and the authentication state from AuthViewModel. Once created, the RideStatusViewModel takes over to provide real-time updates on the ride's progress.
 
 
 ## Driver Mobile App
