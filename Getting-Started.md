@@ -84,5 +84,5 @@ If the maps fail to load, you will need to add a ".env" file to the "dispatcher_
 ### Running the Driver Frontend
 
 ### Running the Passenger App
-Go to the passenger_frontend folder and open the project in Xcode. Follow the steps [here](https://developers.google.com/identity/sign-in/ios/start-integrating#swift-package-manager) to setup Google Sign in for iOS. The steps include installing Google SignIn SDK for iOS and creating and setting OAuth client ID. Make sure all the urls for APIs which are in ViewModel folders have the correct url to your backend. Then simply run the app. 
+Go to the passenger_frontend folder and open the project in Xcode. Follow the steps [here](https://developers.google.com/identity/sign-in/ios/start-integrating#swift-package-manager) to setup Google Sign in for iOS. The steps include installing Google SignIn SDK for iOS and creating and setting OAuth client ID. Make sure all the urls for APIs which are in ViewModel folders have the correct url to your backend. Then simply run the app on any iOS device running between iOS 17 and 18. You may have to trust the developer in your settings page. Follow the instructions in the dialog if that appears. 
 
