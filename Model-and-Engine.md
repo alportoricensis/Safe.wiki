@@ -35,6 +35,7 @@ struct Booking: Identifiable, Codable {
     let status: String
     // etc
 }
+```
 
 The Service model represents available ride services with properties for provider name, cost, and operating hours. It's defined in [Service.swift](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/RideServices/Models/Service.swift)
 
@@ -44,7 +45,8 @@ For real-time ride tracking, the [RideStatusViewModel](https://github.com/alport
 
 Authentication is handled by the [AuthViewModel](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/Authentication/ViewModels/AuthViewModel.swift) which supports both Google Sign-In and guest access. It maintains the user's authentication state and session information:
 
-```class AuthViewModel: ObservableObject {
+```swift
+class AuthViewModel: ObservableObject {
     @Published var user: User?
     @Published var isAuthenticated = false
     @Published var error: Error?
