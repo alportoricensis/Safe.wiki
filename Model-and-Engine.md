@@ -24,6 +24,31 @@ All pages were written using JSX with react.
 ## Passenger Mobile App
 The passenger mobile app is an iOS app written with Swift, and provides an interface for passengers to book rides with micro-transit agencies. The passenger app interfaces with the backend, making HTTP calls to book rides, cancel rides, retrieve services available, and retrieve prior bookings from the passenger.
 
+The core data model revolves around ride bookings and services in a ride-sharing application. The Booking model, defined in Booking.swift, represents a ride request with properties for pickup/dropoff coordinates, timestamps, and status. It implements Codable for JSON serialization and uses custom CodingKeys to map between Swift properties and API response fields:
+`struct Booking: Identifiable, Codable {
+    let id: Int
+    let pickupLat: Double
+    let pickupLong: Double
+    let dropoffLat: Double
+    let dropoffLong: Double
+    let status: String
+    // etc
+}`
+
+The Service model represents available ride services with properties for provider name, cost, and operating hours. It's defined in [Service.swift](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/RideServices/Models/Service.swift)
+
+The application uses several view models as "engines" to manage business logic and data flow. The [RideRequestViewModel](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/RideRequest/ViewModels/RideRequestViewModel.swift) handles creating new ride requests, managing pickup locations, and communicating with the backend API. The [ChatbotViewModel](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/Account/ViewModels/ChatbotViewModel.swift) manages the chat interface for customer support, maintaining message history and handling API communication.
+
+For real-time ride tracking, the [RideStatusViewModel](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/Bookings/ViewModels/RideStatusViewModel.swift) polls the server for updates on active rides and manages the driver's itinerary.
+
+Authentication is handled by the [AuthViewModel](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/Authentication/ViewModels/AuthViewModel.swift) which supports both Google Sign-In and guest access. It maintains the user's authentication state and session information:
+
+`class AuthViewModel: ObservableObject {
+    @Published var user: User?
+    @Published var isAuthenticated = false
+    @Published var error: Error?`
+
+
 ## Driver Mobile App
 The driver mobile app is an iOS app written with Swift, and provides an interface for drivers of an agency to receive and service ride requests. The driver app interfaces with the backend, making HTTP calls to retrieve itineraries. The driver app also interfaces with Google Maps to retrieve navigation directions.
 
