@@ -25,7 +25,7 @@ All pages were written using JSX with react.
 The passenger mobile app is an iOS app written with Swift, and provides an interface for passengers to book rides with micro-transit agencies. The passenger app interfaces with the backend, making HTTP calls to book rides, cancel rides, retrieve services available, and retrieve prior bookings from the passenger.
 
 The core data model revolves around ride bookings and services in a ride-sharing application. The Booking model, defined in Booking.swift, represents a ride request with properties for pickup/dropoff coordinates, timestamps, and status. It implements Codable for JSON serialization and uses custom CodingKeys to map between Swift properties and API response fields:
-`struct Booking: Identifiable, Codable {
+```struct Booking: Identifiable, Codable {
     let id: Int
     let pickupLat: Double
     let pickupLong: Double
@@ -33,7 +33,7 @@ The core data model revolves around ride bookings and services in a ride-sharing
     let dropoffLong: Double
     let status: String
     // etc
-}`
+}```
 
 The Service model represents available ride services with properties for provider name, cost, and operating hours. It's defined in [Service.swift](https://github.com/alportoricensis/Safe/blob/main/passenger_frontend/passenger_frontend/Features/RideServices/Models/Service.swift)
 
@@ -46,7 +46,8 @@ Authentication is handled by the [AuthViewModel](https://github.com/alportoricen
 ```class AuthViewModel: ObservableObject {
     @Published var user: User?
     @Published var isAuthenticated = false
-    @Published var error: Error?```
+    @Published var error: Error?
+```
 
 
 ## Driver Mobile App
